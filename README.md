@@ -1,4 +1,4 @@
-# 🤖 AI Business Assistant
+#  AI Business Assistant
 
 ### Intelligent Enterprise Document Assistant Powered by Mistral AI & RAG
 
@@ -18,7 +18,7 @@ Instead of manually searching through multiple PDF files, users can simply ask a
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **Multi-PDF Upload:** Upload and manage multiple PDF documents.
 - **Automatic Text Extraction:** Extract document content using PyPDF.
@@ -32,7 +32,7 @@ Instead of manually searching through multiple PDF files, users can simply ask a
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 The application follows a Retrieval-Augmented Generation (RAG) architecture.
 
@@ -83,7 +83,7 @@ The application follows a Retrieval-Augmented Generation (RAG) architecture.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Role |
 |---|---|
@@ -127,7 +127,7 @@ AI-Business-Assistant/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the repository
 
