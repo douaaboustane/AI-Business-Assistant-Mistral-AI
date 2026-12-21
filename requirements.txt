@@ -1,0 +1,7 @@
+mistralai
+python-dotenv
+pypdf
+streamlit
+chromadb
+sentence-transformers
+pandas

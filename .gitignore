@@ -1,0 +1,15 @@
+# Environnement virtuel
+venv/
+
+# Fichiers Python
+__pycache__/
+*.pyc
+
+# Variables d'environnement et clés API
+.env
+
+# Données personnelles
+data/
+
+# Configuration VS Code
+.vscode/
